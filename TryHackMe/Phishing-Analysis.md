@@ -8,7 +8,8 @@ I successfully completed the TryHackMe Phishing Analysis room series and earned 
 
 This documentation records my learning progress and practical cybersecurity development in phishing analysis.
 
-![TryHackMe Phish Hunter Badge](./Phish%20Hunt%20Badge.png)
+<img width="1052" height="650" alt="Phish Hunt Badge" src="https://github.com/user-attachments/assets/c2da3694-786e-4341-99c5-526898fff91b" />
+
 
  2. Training Details
 
